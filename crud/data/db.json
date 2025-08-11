@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "gamil",
+      "email": "gamil@gmail.com"
+    },
+    {
+      "id": "2",
+      "name": "kamil",
+      "email": "kamil@gmail.com"
+    },
+    {
+      "id": "3",
+      "name": "swamil",
+      "email": "samil@gmail.com"
+    },
+    {
+      "id": "4",
+      "name": "lamil",
+      "email": "lamil@gmail.com"
+    },
+    {
+      "id": "6",
+      "name": "famil",
+      "email": "famil@gmail.com"
+    },
+    {
+      "id": "7",
+      "name": "new data",
+      "email": "newdata@gmail.com"
+    }
+  ]
+}
